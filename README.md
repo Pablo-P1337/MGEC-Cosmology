@@ -32,6 +32,10 @@ Researchers can import `mgec_v12_0_full_autonomo.py` directly into their own pip
     pip install numpy scipy
     python mgec_v12_0_full_autonomo.py
 
+    ## Project Status (Work in Progress)
+While the **14 computational modules** included in `v12.0` are fully functional and reproducible as a zero-free-parameter astrophysical inference tool, **MGEC remains an active research project in continuous development** rather than a closed or finalized theory. Upcoming releases will expand the framework and deepen its analytical foundations.
+
+
 ---
 
 # Modelo Gravitatorio-Electromagnético Cósmico (MGEC v12.0)
@@ -67,3 +71,7 @@ Los investigadores pueden importar `mgec_v12_0_full_autonomo.py` directamente en
 ## Ejecución rápida
     pip install numpy scipy
     python mgec_v12_0_full_autonomo.py
+
+    ## Estado del Proyecto (Trabajo en Proceso)
+Si bien los **14 módulos computacionales** incluidos en la `v12.0` son completamente funcionales y reproducibles como herramienta de inferencia astrofísica de cero parámetros libres, **el MGEC constituye un proyecto de investigación activo en desarrollo continuo** y no una teoría cerrada o definitiva. Futuras versiones continuarán ampliando el marco y profundizando sus fundamentos analíticos.
+
